@@ -38,10 +38,10 @@ const Hero = ({ onExploreClick }) => {
           mb="4"
           animation={`${fadeIn} 2s ease-in-out`}
         >
-          Welcome to Aashish Karki&apos;s Website
+          Welcome to My Website
         </Heading>
         <Text fontSize="lg" mb="6" animation={`${fadeIn} 2s ease-in-out`}>
-          Discover more about Aashish Karki 
+          Learn more about Me 
         </Text>
         <Button colorScheme="blue" size="lg" onClick={onExploreClick}>
           Explore
