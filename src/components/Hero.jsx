@@ -1,5 +1,5 @@
 import { Box, Image, Heading, Text, Button } from "@chakra-ui/react";
-import coverPhoto from "../assets/Cover.png";
+import coverPhoto from "../assets/cover.png";
 import { keyframes } from "@emotion/react";
 
 // Animation
@@ -19,7 +19,7 @@ const Hero = ({ onExploreClick }) => {
     <Box position="relative">
       <Image
         src={coverPhoto}
-        alt="Chef Durga Khadka"
+        alt="Aashish Karki"
         objectFit="cover"
         w="100%"
         h={{ base: "300px", md: "400px", lg: "600px" }}
