@@ -44,7 +44,7 @@ const Hero = ({ onExploreClick }) => {
           Learn more about Me 
         </Text>
         <Button colorScheme="blue" size="lg" onClick={onExploreClick}>
-          Explore
+          Learn More
         </Button>
       </Box>
     </Box>
