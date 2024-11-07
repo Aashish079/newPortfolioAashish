@@ -11,13 +11,14 @@ import {
   Button,
   UnorderedList,
   ListItem,
-  Link,
+  Link as ChakraLink
 } from "@chakra-ui/react";
+
 import { FaGlobeAsia, FaUserTie, FaYoutube } from "react-icons/fa";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { withPageTransition } from "../context/TransitionContext";
-import { useLocation } from "react-router-dom";
+import { Link,useLocation } from "react-router-dom";
 import { useEffect } from "react";
 
 // Sample data for experiences
@@ -160,12 +161,12 @@ const ExperiencePage = () => {
             </HStack>
           </VStack>
           <VStack>
-            <Link href="https://www.youtube.com/@aashishkarki7867/videos">
+            <ChakraLink href="https://www.youtube.com/@aashishkarki7867/videos">
             <Icon as={FaYoutube} w={8} h={8} />
             <Text fontWeight="bold" fontSize="small">
               Youtube
             </Text>
-            </Link>
+            </ChakraLink>
             <Text fontSize="small">Aashish Karki</Text>
           </VStack>
         </Flex>
