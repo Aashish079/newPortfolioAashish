@@ -38,7 +38,7 @@ const Hero = ({ onExploreClick }) => {
           mb="4"
           animation={`${fadeIn} 2s ease-in-out`}
         >
-          Welcome to My Website
+            I&apos;m Aashish Karki
         </Heading>
         <Text fontSize="lg" mb="6" animation={`${fadeIn} 2s ease-in-out`}>
           Learn more about Me 
