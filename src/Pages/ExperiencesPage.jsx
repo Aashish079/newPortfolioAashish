@@ -16,11 +16,13 @@ import { FaGlobeAsia, FaUserTie, FaYoutube } from "react-icons/fa";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { withPageTransition } from "../context/TransitionContext";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 
 // Sample data for experiences
 const experiences = [
   {
+    id: "SFTF",
     program: "Seeds for the Future China, 2024",
     location: "Nanning and Shenzhen, China",
     description: [
@@ -33,6 +35,7 @@ const experiences = [
     gallerySection: "/gallery#SFTF",
   },
   {
+    id: "APIETA",
     program: "APIE Teaching Assistant",
     location: "Remote, Online e-Workshops",
     description: [
@@ -44,6 +47,7 @@ const experiences = [
     gallerySection: "/gallery#APIETA",
   },
   {
+    id: "APIE",
     program: "APIE USM Camp 2024",
     location: "Penang, Malaysia",
     description: [
@@ -54,6 +58,7 @@ const experiences = [
     gallerySection: "/gallery#APIE",
   },
   {
+    id: "Fusemachines",
     program: "Fusemachines - AI Fellowship",
     location: "Fusemachines, Nepal",
     description: [
@@ -66,6 +71,7 @@ const experiences = [
     gallerySection: "/gallery#Fusemachines",
   },
   {
+    id: "EBA",
     program: "EBA Hokkaido Fieldwork",
     location: "Hokkaido and Tokyo, Japan",
     description: [
@@ -77,6 +83,7 @@ const experiences = [
     gallerySection: "/gallery#EBA",
   },
   {
+    id: "CSPrep",
     program: "CSPrep.org",
     location: "Remote",
     description: [
@@ -101,6 +108,17 @@ const fadeIn = keyframes`
 `;
 
 const ExperiencePage = () => {
+  const location = useLocation();
+
+  useEffect(() => {
+    if (location.hash) {
+      const element = document.querySelector(location.hash);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+  }, [location.hash]);
+
   return (
     <Box>
       <Navbar />
@@ -183,6 +201,7 @@ const ExperiencePage = () => {
               </Box>
               {/* Experience Content */}
               <Stack
+                id={exp.id}
                 spacing={3}
                 borderWidth="1px"
                 borderRadius="md"
