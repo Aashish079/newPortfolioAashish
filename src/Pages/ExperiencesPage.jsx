@@ -93,7 +93,7 @@ const experiences = [
       "Helped to build and set up Nepal.CSPrep.org, a platform to help Nepali high school students prepare for computer science interviews and international competitions like IOI.",
       "Closely mentored students in the 6 months long cohort of mostly high school students to help them be familiar with Computer Programming.",
     ],
-    date: "Jul 2023 -  May 2024",
+    date: "Jul 2023 -  Feb 2023",
     gallerySection: "Nepal.CSPrep.org",
   },
 ];
