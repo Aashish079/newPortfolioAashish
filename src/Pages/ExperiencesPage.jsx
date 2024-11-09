@@ -94,7 +94,7 @@ const experiences = [
       "Closely mentored students in the 6 months long cohort of mostly high school students to help them be familiar with Computer Programming.",
     ],
     date: "Jul 2023 -  Feb 2023",
-    gallerySection: "Nepal.CSPrep.org",
+    gallerySection: "https://nepal.csprep.org/#team",
   },
 ];
 
@@ -228,7 +228,7 @@ const ExperiencePage = () => {
                 )}
                 {exp.program === "CSPrep.org" ? (
                   <a
-                    href="https://nepal.csprep.org"
+                    href="https://nepal.csprep.org/#team"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
