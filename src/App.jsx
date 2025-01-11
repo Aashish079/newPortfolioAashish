@@ -14,6 +14,7 @@ import ExperiencesPage from "./Pages/ExperiencesPage";
 import YoutubeVideos from "./Pages/YoutubeVideos";
 import ContactMe from "./Pages/ContactMe";
 import FollowPage from "./Pages/FollowPage";
+import Assignments from "./Pages/Assignments/Assignments";
 
 const App = () => {
   return (
@@ -46,6 +47,7 @@ const AnimatedRoutes = () => {
       "/Info",
       "/contact",
       "/follow",
+      "/AI_Assignment1_2024"
     ];
     const currentIndex = paths.indexOf(currentPath);
     const targetIndex = paths.indexOf(path);
@@ -81,6 +83,10 @@ const AnimatedRoutes = () => {
         <Route
           path="/Follow"
           element={<FollowPage onNavigate={handleNavigation} />}
+        />
+        <Route
+          path="/AI_Assignment1_2024"
+          element={<Assignments onNavigate={handleNavigation} />}
         />
       </Routes>
     </AnimatePresence>

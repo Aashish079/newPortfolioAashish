@@ -1,5 +1,5 @@
 import { Box, Image, Heading, Text, Button } from "@chakra-ui/react";
-import coverPhoto from "../assets/cover.png";
+import coverPhoto from "../assets/cover.jpeg";
 import { keyframes } from "@emotion/react";
 
 // Animation
@@ -38,10 +38,10 @@ const Hero = ({ onExploreClick }) => {
           mb="4"
           animation={`${fadeIn} 2s ease-in-out`}
         >
-            I&apos;m Aashish Karki
+          I&apos;m Aashish Karki
         </Heading>
         <Text fontSize="lg" mb="6" animation={`${fadeIn} 2s ease-in-out`}>
-          Learn more about Me 
+          Learn more about Me
         </Text>
         <Button colorScheme="blue" size="lg" onClick={onExploreClick}>
           Learn More

@@ -1,0 +1,1 @@
+const _="/assets/3.%20394568364_3922003661359752_2915772782362610896_n-aJoF7Q7z.jpg";export{_ as default};
