@@ -15,6 +15,7 @@ import YoutubeVideos from "./Pages/YoutubeVideos";
 import ContactMe from "./Pages/ContactMe";
 import FollowPage from "./Pages/FollowPage";
 import Assignments from "./Pages/Assignments/Assignments";
+import EmbeddedAssignment from "./Pages/EmbeddedAssignment";
 
 const App = () => {
   return (
@@ -87,6 +88,10 @@ const AnimatedRoutes = () => {
         <Route
           path="/AI_Assignment1_2024"
           element={<Assignments onNavigate={handleNavigation} />}
+        />
+        <Route
+          path="/EmbeddedAssignment1"
+          element={<EmbeddedAssignment onNavigate={handleNavigation} />}
         />
       </Routes>
     </AnimatePresence>
