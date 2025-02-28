@@ -8,6 +8,7 @@ import {
 } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
 import { TransitionProvider, useTransition } from "./context/TransitionContext";
+import { useEffect } from "react"; // Add this import
 import HomePage from "./Pages/HomePage";
 import GalleryPage from "./Pages/GalleryPage";
 import ExperiencesPage from "./Pages/ExperiencesPage";
@@ -16,6 +17,16 @@ import ContactMe from "./Pages/ContactMe";
 import FollowPage from "./Pages/FollowPage";
 import Assignments from "./Pages/Assignments/Assignments";
 import EmbeddedAssignment from "./Pages/EmbeddedAssignment";
+
+// Create a new component to handle the YouTube redirect
+const RedirectToYouTube = () => {
+  useEffect(() => {
+    // Replace this URL with your specific YouTube video URL
+    window.location.href = "https://youtu.be/YDH21FRGBbw";
+  }, []);
+  
+  return null; // This component doesn't render anything
+};
 
 const App = () => {
   return (
@@ -92,6 +103,11 @@ const AnimatedRoutes = () => {
         <Route
           path="/EmbeddedAssignment1"
           element={<EmbeddedAssignment onNavigate={handleNavigation} />}
+        />
+        {/* Add the new route for YouTube redirect */}
+        <Route
+          path="/OSPresentationVideo"
+          element={<RedirectToYouTube />}
         />
       </Routes>
     </AnimatePresence>
