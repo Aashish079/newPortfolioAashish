@@ -25,8 +25,8 @@ const Navbar = () => {
   const location = useLocation();
   const logoSize = useBreakpointValue({
     base: "50px",
-    md: "100px",
-    lg: "100px",
+    md: "50px",
+    lg: "50px",
   });
   const { isOpen, onOpen, onClose } = useDisclosure();
   const btnRef = useRef();
@@ -46,7 +46,7 @@ const Navbar = () => {
         <Image
           src={logo}
           alt="Description of image"
-          width={logoSize}
+          width={logoSize*2}
           height={logoSize}
           mr="8"
         />

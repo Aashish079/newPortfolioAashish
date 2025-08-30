@@ -24,6 +24,43 @@ import { useEffect } from "react";
 // Sample data for experiences
 const experiences = [
   {
+    id: "MCW",
+    program: "MCW Young Leaders Fellowship",
+    location: "New York University (NYU), NY and Champlain College, Burlington, VT, USA",
+    description: [
+      "Selected as the only Nepalese fellow for the MCW Global Young Leaders Access Program 2024.",
+      "Participated in international leadership training covering community development, project planning, and management.",
+      "Engaged with global changemakers in New York and Burlington to build leadership and implementation skills.",
+    ],
+    date: "Jun 2025 - Jul 2025",
+    gallerySection: null,
+  },
+  {
+    id: "StanfordSL",
+    program: "Stanford Section Leader",
+    location: "Remote, Stanford University",
+    description: [
+      "Selected as a Section Leader for Stanford's Code in Place global initiative (TA).",
+      "Taught Python programming fundamentals to diverse international students through interactive coding sessions.",
+      "Facilitated small-group learning environments to improve student comprehension beyond traditional lecture formats.",
+    ],
+    date: "Apr 2025 - June 2025",
+    gallerySection: null,
+  },
+  {
+    id: "APIEAdvanced",
+    program: "APIE Advanced Camp — SOI Asia, Keio University (Haneda Campus)",
+    location: "Haneda, Japan",
+    description: [
+      "Service Deployment: created VMs in Proxmox from scratch and containerized services using Docker.",
+      "Studied SQL fundamentals, ACID properties, indexing, and database security.",
+      "Implemented monitoring with Zabbix (SNMP, syslog) and considered scalability: SPOFs, redundancy, load balancing and scaling with cloud VMs.",
+      "Built and presented a capstone project in a group of 4 international members, coordinating remotely for 3 months after the camp.",
+    ],
+    date: "April 2025 - May 2025",
+    gallerySection: "/gallery#APIEAdvanced",
+  },
+  {
     id: "SFTF",
     program: "Seeds for the Future China, 2024",
     location: "Nanning and Shenzhen, China",
@@ -158,6 +195,7 @@ const ExperiencePage = () => {
             <HStack>
               <Text>🇲🇾</Text>
               <Text>🇨🇳</Text>
+              <Text>🇺🇸</Text>
             </HStack>
           </VStack>
           <VStack>
