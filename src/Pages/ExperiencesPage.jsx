@@ -28,9 +28,9 @@ const experiences = [
     program: "MCW Young Leaders Fellowship",
     location: "New York University (NYU), NY and Champlain College, Burlington, VT, USA",
     description: [
-      "Selected as the only Nepalese fellow for the MCW Global Young Leaders Access Program 2024.",
+      "Selected as the only Nepalese fellow for the MCW Global Young Leaders Access Program 2025.",
       "Participated in international leadership training covering community development, project planning, and management.",
-      "Engaged with global changemakers in New York and Burlington to build leadership and implementation skills.",
+      "Engaged with global changemakers in New York and Burlington to build leadership, implementation and Project Management skills.",
     ],
     date: "Jun 2025 - Jul 2025",
     gallerySection: null,
