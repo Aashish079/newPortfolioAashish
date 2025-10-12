@@ -17,6 +17,7 @@ import ContactMe from "./Pages/ContactMe";
 import FollowPage from "./Pages/FollowPage";
 import Assignments from "./Pages/Assignments/Assignments";
 import EmbeddedAssignment from "./Pages/EmbeddedAssignment";
+import CampusNetworkStudy from "./Pages/CampusNetworkStudy";
 
 // Create a new component to handle the YouTube redirect
 const RedirectToYouTube = () => {
@@ -59,7 +60,8 @@ const AnimatedRoutes = () => {
       "/Info",
       "/contact",
       "/follow",
-      "/AI_Assignment1_2024"
+      "/AI_Assignment1_2024",
+      "/campus-network-study"
     ];
     const currentIndex = paths.indexOf(currentPath);
     const targetIndex = paths.indexOf(path);
@@ -103,6 +105,10 @@ const AnimatedRoutes = () => {
         <Route
           path="/EmbeddedAssignment1"
           element={<EmbeddedAssignment onNavigate={handleNavigation} />}
+        />
+        <Route
+          path="/campus-network-study"
+          element={<CampusNetworkStudy onNavigate={handleNavigation} />}
         />
         {/* Add the new route for YouTube redirect */}
         <Route
