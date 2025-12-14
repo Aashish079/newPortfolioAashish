@@ -45,7 +45,7 @@ const experiences = [
       "Facilitated small-group learning environments to improve student comprehension beyond traditional lecture formats.",
     ],
     date: "Apr 2025 - June 2025",
-    gallerySection: null,
+    gallerySection: "https://www.linkedin.com/feed/update/urn:li:activity:7356050935099412480/",
   },
   {
     id: "APIEAdvanced",
@@ -58,7 +58,7 @@ const experiences = [
       "Built and presented a capstone project in a group of 4 international members, coordinating remotely for 3 months after the camp.",
     ],
     date: "April 2025 - May 2025",
-    gallerySection: "/gallery#APIEAdvanced",
+    gallerySection: "https://www.linkedin.com/posts/aashish-karki-718757233_apiecamp-soiasia-aitac-activity-7333732279791308801-9ecB/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADpPTEQB8pGO4ol67eOpmYl6D2TL04V8P0I",
   },
   {
     id: "SFTF",
