@@ -33,7 +33,7 @@ const experiences = [
       "Engaged with global changemakers in New York and Burlington to build leadership, implementation and Project Management skills.",
     ],
     date: "Jun 2025 - Jul 2025",
-    gallerySection: null,
+    gallerySection: "/gallery#MCW",
   },
   {
     id: "StanfordSL",

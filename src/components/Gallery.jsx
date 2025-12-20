@@ -16,6 +16,7 @@ import logoEBA from "../assets/logoEBA.jpeg";
 import logofuse from "../assets/fusemachines_logo.jpeg";
 import logoAPIE from "../assets/SOIAsialogo.jpeg";
 import logoSFTF from "../assets/seedsforthefuture_logo.jpeg";
+import logoMCW from "../assets/logoMCW.png";
 //Dynamically importing all the images from the event directory
 const images = import.meta.glob(
   "../assets/eventPhotos/*.{jpg,jpeg,png,svg, JPG, PNG}"
@@ -55,6 +56,7 @@ const Gallery = () => {
     APIE: [],
     APIETA: [],
     SFTF: [],
+    MCW: [],
   });
   const [loading, setLoading] = useState(true);
   const [fadeOutSpinner, setFadeOutSpinner] = useState(false);
@@ -95,6 +97,7 @@ const Gallery = () => {
         APIE: [],
         APIETA: [],
         SFTF: [],
+        MCW: [],
       };
 
       importedImages.forEach((image) => {
@@ -108,6 +111,8 @@ const Gallery = () => {
           categorizedImages.APIETA.push(image);
         } else if (image.filename.startsWith("1.")) {
           categorizedImages.SFTF.push(image);
+        } else if (image.filename.startsWith("6.")) {
+          categorizedImages.MCW.push(image);
         }
       });
       setGalleryItems(categorizedImages);
@@ -328,6 +333,46 @@ const Gallery = () => {
               </HStack>
               <SimpleGrid columns={{ base: 1, sm: 2, md: 3 }} spacing={4}>
                 {galleryItems.SFTF.map((item, index) => (
+                  <Box
+                    key={item.id}
+                    gridRow={`span ${aspectRatios[item.id] > 1 ? 1 : 2}`}
+                    overflow="hidden"
+                    borderRadius="md"
+                    position="relative"
+                    animation={`${fadeIn} 2s ease-in-out ${
+                      index * 0.1
+                    }s forwards`}
+                  >
+                    <Image
+                      src={item.src}
+                      alt={item.alt}
+                      objectFit="cover"
+                      width="100%"
+                      height="100%"
+                      transition="transform 0.3s"
+                      _hover={{ transform: "scale(1.05)" }}
+                      loading="lazy"
+                      onLoad={(e) => handleImageLoad(item.id, e)}
+                    />
+                  </Box>
+                ))}
+              </SimpleGrid>
+            </Box>
+            <Box id="MCW" mb={10}>
+              <HStack alignItems="center">
+                <Heading as="h2" size="lg">
+                  MCW Fellowship
+                </Heading>
+                <Image
+                  src={logoMCW}
+                  alt="logoMCW"
+                  width={logoSize*1.5}
+                  height={logoSize}
+                  mr="8"
+                />
+              </HStack>
+              <SimpleGrid columns={{ base: 1, sm: 2, md: 3 }} spacing={4}>
+                {galleryItems.MCW.map((item, index) => (
                   <Box
                     key={item.id}
                     gridRow={`span ${aspectRatios[item.id] > 1 ? 1 : 2}`}
