@@ -18,6 +18,9 @@ import FollowPage from "./Pages/FollowPage";
 import Assignments from "./Pages/Assignments/Assignments";
 import EmbeddedAssignment from "./Pages/EmbeddedAssignment";
 import CampusNetworkStudy from "./Pages/CampusNetworkStudy";
+import SecurityOpsSyllabus from "./Pages/SecurityOpsSyllabus";
+import AdvancedSecOpsSyllabus from "./Pages/AdvancedSecOpsSyllabus";
+import GenAISyllabus from "./Pages/GenAISyllabus";
 
 // Create a new component to handle the YouTube redirect
 const RedirectToYouTube = () => {
@@ -109,6 +112,18 @@ const AnimatedRoutes = () => {
         <Route
           path="/campus-network-study"
           element={<CampusNetworkStudy onNavigate={handleNavigation} />}
+        />
+        <Route
+          path="/SecurityOps-Syllabus"
+          element={<SecurityOpsSyllabus />}
+        />
+        <Route
+          path="/AdvancedSecOps-Syllabus"
+          element={<AdvancedSecOpsSyllabus />}
+        />
+        <Route
+          path="/GenAI-Syllabus"
+          element={<GenAISyllabus />}
         />
         {/* Add the new route for YouTube redirect */}
         <Route
