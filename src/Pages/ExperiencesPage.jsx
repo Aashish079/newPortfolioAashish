@@ -20,9 +20,20 @@ import Footer from "../components/Footer";
 import { withPageTransition } from "../context/TransitionContext";
 import { Link,useLocation } from "react-router-dom";
 import { useEffect } from "react";
+import { glassCard } from "../styles/glass";
 
 // Sample data for experiences
 const experiences = [
+  {
+    id: "APNIC",
+    program: "APNIC Fellowship",
+    location: "Mumbai, Maharashtra, India (Hybrid)",
+    description: [
+      "Selected as an APNIC Fellow for training on internet routing, network and backend automation, security operations, and cloud and enterprise security.",
+      "Developing technical presentation and facilitation skills alongside hands-on network engineering training.",
+    ],
+    date: "Apr 2026 - Present",
+  },
   {
     id: "MCW",
     program: "MCW Young Leaders Fellowship",
@@ -34,18 +45,6 @@ const experiences = [
     ],
     date: "Jun 2025 - Jul 2025",
     gallerySection: "/gallery#MCW",
-  },
-  {
-    id: "StanfordSL",
-    program: "Stanford Section Leader",
-    location: "Remote, Stanford University",
-    description: [
-      "Selected as a Section Leader for Stanford's Code in Place global initiative (TA).",
-      "Taught Python programming fundamentals to diverse international students through interactive coding sessions.",
-      "Facilitated small-group learning environments to improve student comprehension beyond traditional lecture formats.",
-    ],
-    date: "Apr 2025 - June 2025",
-    gallerySection: "https://www.linkedin.com/feed/update/urn:li:activity:7356050935099412480/",
   },
   {
     id: "APIEAdvanced",
@@ -74,18 +73,6 @@ const experiences = [
     gallerySection: "/gallery#SFTF",
   },
   {
-    id: "APIETA",
-    program: "APIE Teaching Assistant",
-    location: "Remote, Online e-Workshops",
-    description: [
-      "Got selected as one of the best performing students attending the physical camp for the role of TA.",
-      "Instructing students across Asia with Network infrastructures setup and concepts of Computer Networks and cybersecurity in bi-weekly e-workshops",
-      "Resolving doubts and finding errors raised in the course materials of Understanding the internet and Operating the internet at Future Learn platform",
-    ],
-    date: "24 August 2024 - Present",
-    gallerySection: "/gallery#APIETA",
-  },
-  {
     id: "APIE",
     program: "APIE USM Camp 2024",
     location: "Penang, Malaysia",
@@ -95,19 +82,6 @@ const experiences = [
     ],
     date: "10 August 2024 - 17 August 2024",
     gallerySection: "/gallery#APIE",
-  },
-  {
-    id: "Fusemachines",
-    program: "Fusemachines - AI Fellowship",
-    location: "Fusemachines, Nepal",
-    description: [
-      "Got selected as one of the 250 students among 4k+ applicants for the AI Fellowship Program after rigorous test and interview process.",
-      "Learnt about Machine Learning, Deep Learning, and LLMs from the best resource and guidelines in the country.",
-      "Worked on Assignment projects like Sentiment Analysis, Image Classification, and Chatbot Development.",
-      "Completed the Mathematics Concept Animator Project to generate 3B1B type of video using manim code using LLMs as the Final Capestone Project.",
-    ],
-    date: "10 April 2024 - Present",
-    gallerySection: "/gallery#Fusemachines",
   },
   {
     id: "EBA",
@@ -176,11 +150,13 @@ const ExperiencePage = () => {
           alignItems="center"
           mb={10}
           wrap="wrap"
+          p={6}
+          {...glassCard}
         >
           <VStack>
             <Icon as={FaUserTie} w={8} h={8} />
             <Text fontWeight="bold">Education</Text>
-            <Text>3rd Year</Text>
+            <Text>Graduate</Text>
             <Text>Computer Engineering</Text>
           </VStack>
           <VStack>
@@ -245,10 +221,9 @@ const ExperiencePage = () => {
               <Stack
                 id={exp.id}
                 spacing={3}
-                borderWidth="1px"
-                borderRadius="md"
                 p={5}
                 w="full"
+                {...glassCard}
               >
                 <HStack justifyContent="space-between">
                   <Text fontSize="lg" fontWeight="bold">
@@ -275,11 +250,13 @@ const ExperiencePage = () => {
                     </Button>
                   </a>
                 ) : (
-                  <Link to={`${exp.gallerySection}`}>
-                    <Button colorScheme="blue" size="sm">
-                      View Photos
-                    </Button>
-                  </Link>
+                  exp.gallerySection && (
+                    <Link to={`${exp.gallerySection}`}>
+                      <Button colorScheme="blue" size="sm">
+                        View Photos
+                      </Button>
+                    </Link>
+                  )
                 )}
               </Stack>
             </Flex>

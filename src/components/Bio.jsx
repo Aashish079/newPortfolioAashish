@@ -11,6 +11,7 @@ import {
 import heroImage from "../assets/HeroImage.jpeg";
 import { keyframes } from "@emotion/react";
 import { forwardRef } from "react";
+import { glassCardStrong } from "../styles/glass";
 
 // Animation
 const fadeIn = keyframes`
@@ -30,10 +31,9 @@ const Bio = forwardRef((props, ref) => {
       mx="auto"
       p={8}
       mt={8}
-      borderRadius="lg"
-      boxShadow="lg"
-      bg="white"
+      maxW="1100px"
       ref={ref}
+      {...glassCardStrong}
     >
       <Heading as="h2" fontSize="3xl" textAlign="center" mb={6}>
         About Me
@@ -56,26 +56,29 @@ const Bio = forwardRef((props, ref) => {
         {/* Right Section - Text Content */}
         <VStack flex="2" align="start" spacing={4} pl={{ md: 8 }}>
           <Heading as="h3" fontSize="2xl">
-            I'm Aashish Karki and I'm a{" "}
+            I'm Aashish Karki, a{" "}
             <Text as="span" color="blue.600">
-              Computer Engineering Student
+              Computer Engineer
             </Text>
           </Heading>
           <Text fontSize="md" color="gray.600">
-            I am Aashish Karki, a dedicated Computer Engineering student at the
-            Institute of Engineering, Pulchowk Campus, maintaining a strong
-            academic record while serving as the Technical Coordinator for the
-            Kathmandu Valley Leo Club and winning multiple hackathons. I have
-            gained valuable experience through projects and roles that have
-            honed my full-stack development and AI skills. Participating in
-            international programs, such as the EBA Hokkaido Fieldwork in Japan,
-            the APIE Camp in Malaysia, and the Huawei Seeds for the Future
-            program in China, has expanded my perspective and reinforced my
-            ability to work collaboratively in cross-cultural settings. With a
-            strong foundation in problem-solving, leadership, and a proactive
-            approach to learning, I strive to approach every challenge with
-            humility, dedication, and a commitment to making a meaningful impact
-            in the tech world and humanity as a whole.
+            I am Aashish Karki, a Computer Engineering graduate from the
+            Institute of Engineering, Pulchowk Campus, currently working as an
+            Associate Security Operations Engineer at Guardsix (formerly
+            Logpoint), where I build detection rules, SOAR playbooks, and
+            security analytics for SOC teams. I placed as Second Runner-Up
+            (Individual Category) at the IEEE Nepal Section All Nepal Capture
+            the Flag competition and am currently an APNIC Fellow, training in
+            internet routing, network automation, and enterprise security. I
+            have gained hands-on experience through cloud, AI, and full-stack
+            projects, and international programs such as the EBA Hokkaido
+            Fieldwork in Japan, the APIE Camp in Malaysia, and the Huawei Seeds
+            for the Future program in China, which expanded my perspective and
+            reinforced my ability to work collaboratively in cross-cultural
+            settings. With a strong foundation in problem-solving, security,
+            and a proactive approach to learning, I strive to approach every
+            challenge with humility, dedication, and a commitment to making a
+            meaningful impact in the tech world and humanity as a whole.
           </Text>
           <Link href="/experiences">
             <Button colorScheme="blue" size="lg" mt={4}>

@@ -3,7 +3,13 @@ import { FaFacebook, FaInstagram, FaLinkedin, FaYoutube } from 'react-icons/fa';
 
 const Footer = () => {
   return (
-    <Box bg="gray.800" color="white" py="4" textAlign="center" mt="auto">
+    <Box
+      bg="black"
+      color="white"
+      py="4"
+      textAlign="center"
+      mt="auto"
+    >
       <Text>&copy; {new Date().getFullYear()} Aashish Karki. All rights reserved.</Text>
       <HStack spacing={4} justify="center" mt={2}>
         <IconButton

@@ -12,6 +12,7 @@ import { useEffect } from "react"; // Add this import
 import HomePage from "./Pages/HomePage";
 import GalleryPage from "./Pages/GalleryPage";
 import ExperiencesPage from "./Pages/ExperiencesPage";
+import WorkExperiencePage from "./Pages/WorkExperiencePage";
 import YoutubeVideos from "./Pages/YoutubeVideos";
 import ContactMe from "./Pages/ContactMe";
 import FollowPage from "./Pages/FollowPage";
@@ -21,6 +22,7 @@ import CampusNetworkStudy from "./Pages/CampusNetworkStudy";
 import SecurityOpsSyllabus from "./Pages/SecurityOpsSyllabus";
 import AdvancedSecOpsSyllabus from "./Pages/AdvancedSecOpsSyllabus";
 import GenAISyllabus from "./Pages/GenAISyllabus";
+import AdexApprenticeshipCertificate from "./Pages/AdexApprenticeshipCertificate";
 
 // Create a new component to handle the YouTube redirect
 const RedirectToYouTube = () => {
@@ -59,6 +61,7 @@ const AnimatedRoutes = () => {
       "/gallery",
       "/masterclass",
       "/upcommingevents",
+      "/work-experience",
       "/experiences",
       "/Info",
       "/contact",
@@ -84,6 +87,10 @@ const AnimatedRoutes = () => {
         <Route
           path="/gallery"
           element={<GalleryPage onNavigate={handleNavigation} />}
+        />
+        <Route
+          path="/work-experience"
+          element={<WorkExperiencePage onNavigate={handleNavigation} />}
         />
         <Route
           path="/experiences"
@@ -124,6 +131,10 @@ const AnimatedRoutes = () => {
         <Route
           path="/GenAI-Syllabus"
           element={<GenAISyllabus />}
+        />
+        <Route
+          path="/Adex-Apprenticeship-Certificate"
+          element={<AdexApprenticeshipCertificate />}
         />
         {/* Add the new route for YouTube redirect */}
         <Route

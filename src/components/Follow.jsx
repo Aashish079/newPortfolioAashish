@@ -1,5 +1,6 @@
 import { Box, HStack, Text, Icon, Link, VStack, Flex, keyframes } from '@chakra-ui/react';
 import { FaFacebook, FaInstagram, FaTwitter, FaYoutube, FaLinkedin } from 'react-icons/fa'; // Add more icons as needed
+import { glassCard } from '../styles/glass';
 
 // Sample data for social media links
 const socialLinks = [
@@ -59,13 +60,11 @@ const Follow = () => {
         <Link href={social.url} isExternal key={index} _hover={{ textDecoration: 'none' }}>
           <Box
             p={4}
-            borderRadius="md"
-            boxShadow="lg"
-            bg="white"
             display="flex"
             alignItems="center"
             _hover={{ transform: 'translateY(-10px)', transition: '0.5s' }}
             animation={`${fadeIn} 1s ease-in-out ${index * 0.1}s forwards`}
+            {...glassCard}
           >
             <HStack spacing={4}>
               <Box

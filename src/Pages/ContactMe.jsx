@@ -16,6 +16,7 @@ import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { withPageTransition } from "../context/TransitionContext";
+import { glassCardStrong, glassInput } from "../styles/glass";
 
 const ContactMe = () => {
   const [fromEmail, setFromEmail] = useState("");
@@ -55,10 +56,8 @@ const ContactMe = () => {
         mx="auto"
         mt={10}
         mb={10}
-        borderRadius="md"
-        boxShadow="lg"
-        bg="white"
         height={{ base: "auto", md: "auto" }}
+        {...glassCardStrong}
       >
         <Heading as="h3" size="lg" textAlign="center" mb={4}>
           EMAIL
@@ -71,7 +70,7 @@ const ContactMe = () => {
                 type="email"
                 value="karkiaashish54@gmail.com"
                 isReadOnly
-                bg="gray.100"
+                {...glassInput}
               />
             </FormControl>
             <FormControl isRequired>
@@ -81,6 +80,7 @@ const ContactMe = () => {
                 placeholder="Your email"
                 value={fromEmail}
                 onChange={(e) => setFromEmail(e.target.value)}
+                {...glassInput}
               />
             </FormControl>
             <FormControl isRequired>
@@ -90,6 +90,7 @@ const ContactMe = () => {
                 placeholder="Subject"
                 value={subject}
                 onChange={(e) => setSubject(e.target.value)}
+                {...glassInput}
               />
             </FormControl>
             <FormControl isRequired>
@@ -99,6 +100,7 @@ const ContactMe = () => {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 rows={4}
+                {...glassInput}
               />
             </FormControl>
             <Button type="submit" colorScheme="blue" width="full" mt={4}>

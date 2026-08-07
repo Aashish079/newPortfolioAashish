@@ -33,6 +33,7 @@ const Navbar = () => {
 
   const navItems = [
     { name: "Home", path: "/" },
+    { name: "Work Experience", path: "/work-experience" },
     { name: "Gallery", path: "/gallery" },
     { name: "Experiences", path: "/experiences" },
     { name: "Info", path: "/Info" },
@@ -48,10 +49,9 @@ const Navbar = () => {
       position="sticky"
       top="0"
       zIndex="1000"
-      bg="rgba(255, 255, 255, 0.7)"
-      backdropFilter="blur(10px)"
-      boxShadow="0 4px 30px rgba(0, 0, 0, 0.1)"
-      borderBottom="1px solid rgba(255, 255, 255, 0.3)"
+      bg="rgba(255, 255, 255, 0.45)"
+      boxShadow="0 4px 30px rgba(31, 38, 135, 0.1)"
+      borderBottom="1px solid rgba(255, 255, 255, 0.4)"
     >
       <Link href="/" mr="8">
         <Image
