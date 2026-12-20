@@ -11,6 +11,7 @@ import {
 import heroImage from "../assets/HeroImage.jpeg";
 import { keyframes } from "@emotion/react";
 import { forwardRef } from "react";
+import { Link as RouterLink } from "react-router-dom";
 import { glassCardStrong } from "../styles/glass";
 
 // Animation
@@ -80,12 +81,12 @@ const Bio = forwardRef((props, ref) => {
             challenge with humility, dedication, and a commitment to making a
             meaningful impact in the tech world and humanity as a whole.
           </Text>
-          <Link href="/experiences">
+          <Link as={RouterLink} to="/experiences">
             <Button colorScheme="blue" size="lg" mt={4}>
               Know More
             </Button>
           </Link>
-          <Link href="/contact">
+          <Link as={RouterLink} to="/contact">
             <Button colorScheme="blue" size="lg" mt={4}>
               Contact Me
             </Button>

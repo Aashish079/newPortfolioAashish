@@ -53,7 +53,7 @@ const Navbar = () => {
       boxShadow="0 4px 30px rgba(31, 38, 135, 0.1)"
       borderBottom="1px solid rgba(255, 255, 255, 0.4)"
     >
-      <Link href="/" mr="8">
+      <Link as={RouterLink} to="/" mr="8">
         <Image
           src={logo}
           alt="Description of image"

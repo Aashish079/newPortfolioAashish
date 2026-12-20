@@ -37,7 +37,7 @@ const RedirectToYouTube = () => {
 const App = () => {
   return (
     <ChakraProvider>
-      <BrowserRouter>
+      <BrowserRouter basename={import.meta.env.BASE_URL}>
         <TransitionProvider>
           <Box>
             <AnimatedRoutes />
