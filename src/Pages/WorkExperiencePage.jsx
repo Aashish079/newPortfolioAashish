@@ -67,6 +67,24 @@ const workExperience = [
     ],
   },
   {
+    id: "IOEExamController",
+    company: "Exam Controller Division, IOE",
+    location: "Lalitpur, Nepal",
+    duration: "Jul 2024 - Jun 2025",
+    roles: [
+      {
+        title: "Student Developer",
+        date: "Jul 2024 - Jun 2025",
+        description: [
+          "Developed and maintained the Exam Controller Division's software and web application.",
+          "Worked on the reporting system and implemented features like PDF generation and Excel sheet generation.",
+          "Tech Stack: React.js, Nest.js, and MS SQL.",
+          "Handled on-prem deployment and used GitLab for version control and collaboration.",
+        ],
+      },
+    ],
+  },
+  {
     id: "APIETA",
     company: "Asia Pacific Internet Engineering Program",
     location: "Remote, Online e-Workshops",
